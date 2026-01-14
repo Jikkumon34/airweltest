@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pleated Mosquito Net | Airwell Details</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#D90429',
+                            dark: '#8D0801',
+                            light: '#EF233C',
+                            50: '#FFF5F5',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .active-thumb {
+            border-color: #D90429;
+        }
+
+        .tab-active {
+            border-bottom: 2px solid #D90429;
+            color: #D90429;
+            font-weight: 600;
+        }
+
+        .tab-inactive {
+            color: #6B7280;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 antialiased bg-gray-50 pb-20 md:pb-0">
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-50 transform translate-x-full transition-transform duration-300 flex flex-col justify-center items-center space-y-8 md:hidden">
+        <button id="close-menu" class="absolute top-6 right-6 text-3xl text-gray-800 focus:outline-none"><i
+                class="fas fa-times"></i></button>
+        <a href="index.html" class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">Home</a>
+        <a href="products.html" class="mobile-link text-2xl font-heading font-bold text-brand">Products</a>
+        <a href="about.html"
+            class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">About</a>
+        <a href="contact.html"
+            class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">Contact</a>
+    </div>
+
+    <nav class="fixed w-full z-40 top-0 glass-nav border-b border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-brand to-brand-dark rounded-lg flex items-center justify-center text-white shadow-lg">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <span class="font-heading font-bold text-2xl tracking-tight text-gray-900">
+                        AIR<span class="text-brand">WELL</span>
+                    </span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">HOME</a>
+                    <a href="products.html" class="text-sm font-bold text-brand transition">PRODUCTS</a>
+                    <a href="about.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">ABOUT</a>
+                    <a href="contact.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">CONTACT</a>
+                    <a href="contact.html"
+                        class="bg-brand hover:bg-brand-dark text-white px-6 py-2.5 rounded-full font-medium transition shadow-lg shadow-brand/20">Get
+                        Quote</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="open-menu" class="text-gray-800 text-2xl"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="pt-24 pb-4 bg-white border-b border-gray-100">
+        <div class="container mx-auto px-4 text-sm text-gray-500">
+            <a href="index.html" class="hover:text-brand">Home</a>
+            <span class="mx-2">/</span>
+            <a href="products.html" class="hover:text-brand">Products</a>
+            <span class="mx-2">/</span>
+            <span class="text-gray-900 font-medium">Pleated Mosquito Net</span>
+        </div>
+    </div>
+
+    <section class="py-10 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-12">
+
+                <div class="lg:w-1/2">
+                    <div class="relative bg-gray-100 rounded-3xl overflow-hidden mb-4 shadow-sm h-[400px] md:h-[500px]">
+                        <span
+                            class="absolute top-4 left-4 bg-brand text-white px-3 py-1 rounded-full text-xs font-bold z-10">BEST
+                            SELLER</span>
+                        <img id="mainImage"
+                            src="https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?w=1000&q=90"
+                            class="w-full h-full object-cover transition duration-500" alt="Pleated Net Main">
+                    </div>
+
+                    <div class="grid grid-cols-4 gap-4">
+                        <div onclick="changeImage(this.src)"
+                            src="https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?w=1000&q=90"
+                            class="cursor-pointer border-2 active-thumb rounded-xl overflow-hidden h-24">
+                            <img src="https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?w=200&q=80"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div onclick="changeImage(this.src)"
+                            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1000&q=90"
+                            class="cursor-pointer border-2 border-transparent hover:border-brand-light rounded-xl overflow-hidden h-24">
+                            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=200&q=80"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div onclick="changeImage(this.src)"
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&q=90"
+                            class="cursor-pointer border-2 border-transparent hover:border-brand-light rounded-xl overflow-hidden h-24">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=200&q=80"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div onclick="changeImage(this.src)"
+                            src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=1000&q=90"
+                            class="cursor-pointer border-2 border-transparent hover:border-brand-light rounded-xl overflow-hidden h-24">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=200&q=80"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 flex flex-col justify-center">
+                    <h1 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mb-2">Pleated Mosquito Net
+                        System</h1>
+
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="flex text-yellow-400 text-sm">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-sm text-gray-500">(142 Reviews)</span>
+                        <span class="text-sm text-green-600 font-semibold"><i class="fas fa-check-circle"></i> In
+                            Stock</span>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 mb-8">
+                        <p class="text-gray-500 text-sm mb-1">Starting Price</p>
+                        <div class="flex items-end gap-2">
+                            <span class="text-3xl font-bold text-brand">₹180</span>
+                            <span class="text-gray-500 mb-1">/ sq.ft (Approx)</span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-2">*Final price depends on window size and installation
+                            complexity.</p>
+                    </div>
+
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        The ultimate space-saving solution for modern homes. Our pleated mesh technology allows the net
+                        to fold neatly into a cassette, becoming virtually invisible when not in use. Perfect for
+                        balconies, large windows, and tight spaces.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <span class="text-sm font-medium">100% Airflow</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-green-50 text-green-600 flex items-center justify-center">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <span class="text-sm font-medium">5 Year Warranty</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-purple-50 text-purple-600 flex items-center justify-center">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <span class="text-sm font-medium">Washable Mesh</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 rounded-full bg-orange-50 text-orange-600 flex items-center justify-center">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <span class="text-sm font-medium">Free Installation</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/917907013081?text=Hi,%20I%20am%20interested%20in%20Pleated%20Mosquito%20Net"
+                            target="_blank"
+                            class="flex-1 bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-xl text-center shadow-lg hover:shadow-green-500/30 transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-xl"></i> Chat on WhatsApp
+                        </a>
+                        <a href="tel:+917907013081"
+                            class="flex-1 bg-gray-900 hover:bg-gray-800 text-white font-bold py-4 rounded-xl text-center shadow-lg transition flex items-center justify-center gap-2">
+                            <i class="fas fa-phone-alt"></i> Call for Quote
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-gray-50 border-t border-gray-200">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
+            <div class="flex border-b border-gray-200 mb-8 overflow-x-auto">
+                <button onclick="switchTab('desc')" id="tab-desc"
+                    class="tab-active px-6 py-4 text-sm font-medium transition focus:outline-none whitespace-nowrap">Description</button>
+                <button onclick="switchTab('specs')" id="tab-specs"
+                    class="tab-inactive px-6 py-4 text-sm font-medium transition focus:outline-none hover:text-brand whitespace-nowrap">Specifications</button>
+                <button onclick="switchTab('care')" id="tab-care"
+                    class="tab-inactive px-6 py-4 text-sm font-medium transition focus:outline-none hover:text-brand whitespace-nowrap">Care
+                    Instructions</button>
+            </div>
+
+            <div id="content-desc" class="block">
+                <h3 class="text-xl font-bold mb-4">Why choose the Pleated System?</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Unlike traditional Velcro nets that require manual peeling, or hinged nets that take up opening
+                    space, the Pleated System is designed for the modern home. The unique zig-zag mesh technology is
+                    inspired by Japanese architectural designs, providing high tensile strength while retaining shape
+                    memory.
+                </p>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-check text-brand mt-1"></i> <span>Smooth sliding
+                            mechanism with no bottom track options (trip-free).</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check text-brand mt-1"></i> <span>Available in
+                            multiple colors to match your window frames (Wood, White, Black).</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-check text-brand mt-1"></i> <span>Can cover
+                            large widths up to 10 feet in a single shutter.</span></li>
+                </ul>
+            </div>
+
+            <div id="content-specs" class="hidden">
+                <table class="w-full text-left text-sm text-gray-600">
+                    <tbody class="bg-white divide-y divide-gray-100">
+                        <tr class="border-b">
+                            <th class="py-3 px-4 bg-gray-50 font-semibold w-1/3">Frame Material</th>
+                            <td class="py-3 px-4">Hindalco Aluminum (Powder Coated)</td>
+                        </tr>
+                        <tr class="border-b">
+                            <th class="py-3 px-4 bg-gray-50 font-semibold">Mesh Material</th>
+                            <td class="py-3 px-4">Fiberglass with PVC Coating</td>
+                        </tr>
+                        <tr class="border-b">
+                            <th class="py-3 px-4 bg-gray-50 font-semibold">Mesh Visibility</th>
+                            <td class="py-3 px-4">High Transparency (Grey/Black)</td>
+                        </tr>
+                        <tr class="border-b">
+                            <th class="py-3 px-4 bg-gray-50 font-semibold">Warranty</th>
+                            <td class="py-3 px-4">5 Years on Mechanism</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="content-care" class="hidden">
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                    <h4 class="font-bold text-blue-900 mb-2">Maintenance is Easy</h4>
+                    <p class="text-blue-800 text-sm mb-4">You do not need to remove the net for cleaning.</p>
+                    <ul class="list-disc list-inside text-sm text-blue-800 space-y-2">
+                        <li>Use a vacuum cleaner with a soft brush attachment once a month.</li>
+                        <li>Wipe the frame with a damp cloth.</li>
+                        <li>Do not use harsh chemicals or wire brushes on the mesh.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold mb-8">Related Products</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="#" class="group block">
+                    <div class="rounded-xl overflow-hidden mb-3 h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-gray-900 group-hover:text-brand">Magnetic Door</h3>
+                    <p class="text-sm text-gray-500">₹120 / sq.ft</p>
+                </a>
+                <a href="#" class="group block">
+                    <div class="rounded-xl overflow-hidden mb-3 h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?w=600&q=80"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-gray-900 group-hover:text-brand">Velcro Net</h3>
+                    <p class="text-sm text-gray-500">₹40 / sq.ft</p>
+                </a>
+                <a href="#" class="group block">
+                    <div class="rounded-xl overflow-hidden mb-3 h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1505409627996-7661074f4c22?w=600&q=80"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-gray-900 group-hover:text-brand">Openable Shutter</h3>
+                    <p class="text-sm text-gray-500">₹250 / sq.ft</p>
+                </a>
+                <a href="#" class="group block">
+                    <div class="rounded-xl overflow-hidden mb-3 h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1585128719715-46776b56a0d1?w=600&q=80"
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    </div>
+                    <h3 class="font-bold text-gray-900 group-hover:text-brand">Ventilator Mesh</h3>
+                    <p class="text-sm text-gray-500">Fixed Price</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div
+        class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 p-3 md:hidden z-50 flex gap-3 shadow-[0_-5px_20px_rgba(0,0,0,0.1)]">
+        <a href="https://wa.me/917907013081"
+            class="flex-1 bg-green-500 text-white rounded-lg flex items-center justify-center py-3 font-bold text-sm">
+            <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+        </a>
+        <a href="tel:+917907013081"
+            class="flex-1 bg-brand text-white rounded-lg flex items-center justify-center py-3 font-bold text-sm">
+            <i class="fas fa-phone mr-2"></i> Call Now
+        </a>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="bg-white pt-16 pb-10 border-t border-gray-200 hidden md:block">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="font-heading font-bold text-2xl text-gray-900">
+                            AIR<span class="text-brand">WELL</span>
+                        </span>
+                    </div>
+                    <p class="text-gray-500 mb-6">
+                        Protecting families in Kerala with premium quality mosquito nets and blinds.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-brand hover:text-white transition"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-brand hover:text-white transition"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-brand"></i>
+                            <span>123, Near Main Bridge,<br>Cochin, Kerala - 682001</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-brand"></i>
+                            <span>+91 790 701 3081</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><a href="index.html" class="hover:text-brand transition">Home</a></li>
+                        <li><a href="products.html" class="text-brand">Products</a></li>
+                        <li><a href="about.html" class="hover:text-brand transition">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-brand transition">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-100 pt-8 text-center text-gray-400 text-sm">
+                &copy; 2024 Airwell Mosquito Net Fittings.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Logic
+        const mobileMenu = document.getElementById('mobile-menu');
+        const openBtn = document.getElementById('open-menu');
+        const closeBtn = document.getElementById('close-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        openBtn.addEventListener('click', () => mobileMenu.classList.remove('translate-x-full'));
+        closeBtn.addEventListener('click', () => mobileMenu.classList.add('translate-x-full'));
+        mobileLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('translate-x-full')));
+
+        // Image Gallery Logic
+        function changeImage(srcElement) {
+            document.getElementById('mainImage').src = srcElement;
+        }
+
+        // Tab Switching Logic
+        function switchTab(tabName) {
+            document.getElementById('content-desc').classList.add('hidden');
+            document.getElementById('content-specs').classList.add('hidden');
+            document.getElementById('content-care').classList.add('hidden');
+
+            const tabs = ['desc', 'specs', 'care'];
+            tabs.forEach(t => {
+                const btn = document.getElementById('tab-' + t);
+                btn.classList.remove('tab-active');
+                btn.classList.add('tab-inactive');
+            });
+
+            document.getElementById('content-' + tabName).classList.remove('hidden');
+
+            const activeBtn = document.getElementById('tab-' + tabName);
+            activeBtn.classList.add('tab-active');
+            activeBtn.classList.remove('tab-inactive');
+        }
+    </script>
+</body>
+
+</html>

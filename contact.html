@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Airwell Mosquito Net Fittings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#D90429',
+                            dark: '#8D0801',
+                            light: '#EF233C',
+                            50: '#FFF5F5',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .input-field {
+            transition: all 0.3s ease;
+        }
+
+        .input-field:focus {
+            box-shadow: 0 0 0 4px rgba(217, 4, 41, 0.1);
+            border-color: #D90429;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-50 transform translate-x-full transition-transform duration-300 flex flex-col justify-center items-center space-y-8 md:hidden">
+        <button id="close-menu" class="absolute top-6 right-6 text-3xl text-gray-800 focus:outline-none"><i
+                class="fas fa-times"></i></button>
+        <a href="index.html" class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">Home</a>
+        <a href="products.html"
+            class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">Products</a>
+        <a href="about.html"
+            class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">About</a>
+        <a href="contact.html" class="mobile-link text-2xl font-heading font-bold text-brand">Contact</a>
+    </div>
+
+    <nav class="fixed w-full z-40 top-0 glass-nav border-b border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-brand to-brand-dark rounded-lg flex items-center justify-center text-white shadow-lg">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <span class="font-heading font-bold text-2xl tracking-tight text-gray-900">
+                        AIR<span class="text-brand">WELL</span>
+                    </span>
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">HOME</a>
+                    <a href="products.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">PRODUCTS</a>
+                    <a href="about.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">ABOUT</a>
+                    <a href="contact.html" class="text-sm font-bold text-brand transition">CONTACT</a>
+                    <a href="contact.html"
+                        class="bg-brand hover:bg-brand-dark text-white px-6 py-2.5 rounded-full font-medium transition shadow-lg shadow-brand/20">Get
+                        Quote</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="open-menu" class="text-gray-800 text-2xl"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-gray-900 pt-32 pb-32 relative overflow-hidden">
+        <div
+            class="absolute top-0 right-0 w-96 h-96 bg-brand opacity-10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2">
+        </div>
+
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <span class="text-brand-light font-bold tracking-widest uppercase text-sm">24/7 Support</span>
+            <h1 class="text-4xl md:text-6xl font-heading font-bold text-white mt-2 mb-4">Get In Touch</h1>
+            <p class="text-gray-400 max-w-xl mx-auto text-lg">Have a question about our products or need a custom
+                measurement? We are here to help.</p>
+        </div>
+    </header>
+
+    <section class="relative z-20 -mt-20 pb-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-8">
+
+                <div class="lg:col-span-2 bg-white rounded-3xl shadow-xl p-8 md:p-10 border border-gray-100">
+                    <div class="flex items-center justify-between mb-8">
+                        <h2 class="text-2xl font-bold text-gray-900">Send us a message</h2>
+                        <span
+                            class="bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full font-bold flex items-center gap-1">
+                            <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div> Online Now
+                        </span>
+                    </div>
+
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                <input type="text" placeholder="John"
+                                    class="input-field w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" placeholder="+91 000 000 0000"
+                                    class="input-field w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 outline-none">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Select Service</label>
+                            <select
+                                class="input-field w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 outline-none text-gray-600">
+                                <option>General Inquiry</option>
+                                <option>Pleated Mosquito Net</option>
+                                <option>Door & Grill Net</option>
+                                <option>Book Home Inspection</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" placeholder="I am interested in..."
+                                class="input-field w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 outline-none"></textarea>
+                        </div>
+
+                        <button type="button"
+                            class="w-full bg-brand hover:bg-brand-dark text-white font-bold py-4 rounded-xl shadow-lg shadow-brand/30 transition transform hover:-translate-y-1">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <div class="space-y-6">
+
+                    <a href="tel:+917907013081"
+                        class="block bg-white p-6 rounded-2xl shadow-lg border border-gray-100 group hover:border-brand transition">
+                        <div
+                            class="w-12 h-12 bg-brand-50 text-brand rounded-full flex items-center justify-center text-xl mb-4 group-hover:bg-brand group-hover:text-white transition">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Call Us Directly</h3>
+                        <p class="text-gray-500 text-sm mb-2">Mon-Sat, 9am to 6pm</p>
+                        <p class="text-xl font-bold text-brand group-hover:underline">+91 790 701 3081</p>
+                    </a>
+
+                    <a href="https://wa.me/917907013081" target="_blank"
+                        class="block bg-green-50 p-6 rounded-2xl shadow-lg border border-green-100 group hover:bg-green-100 transition">
+                        <div
+                            class="w-12 h-12 bg-white text-green-600 rounded-full flex items-center justify-center text-xl mb-4 shadow-sm">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-green-900">Chat on WhatsApp</h3>
+                        <p class="text-green-700 text-sm mb-2">Fastest response time</p>
+                        <p class="text-lg font-bold text-green-800 flex items-center gap-2">Chat Now <i
+                                class="fas fa-arrow-right text-sm"></i></p>
+                    </a>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                        <div
+                            class="w-12 h-12 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Our Office</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mt-2">
+                            Airwell Mosquito Net Fittings,<br>
+                            123, Ernakulam Main Road,<br>
+                            Cochin, Kerala - 682001
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-200 rounded-3xl overflow-hidden h-96 shadow-inner relative">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d251482.7248386653!2d76.15585640723812!3d9.982342371452243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080d514abec6bf%3A0xbd582caa5844192!2sKochi%2C%20Kerala!5e0!3m2!1sen!2sin!4v1690000000000!5m2!1sen!2sin"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    class="grayscale hover:grayscale-0 transition duration-700">
+                </iframe>
+                <div class="absolute bottom-6 left-6 bg-white p-4 rounded-xl shadow-lg flex items-center gap-3">
+                    <img src="https://ui-avatars.com/api/?name=Air+Well&background=D90429&color=fff"
+                        class="w-10 h-10 rounded-full">
+                    <div>
+                        <p class="font-bold text-sm text-gray-900">Serving all Kerala</p>
+                        <p class="text-xs text-gray-500">Free Home Visits Available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-24 bg-white">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+
+            <div class="space-y-4">
+                <div
+                    class="border border-gray-200 rounded-2xl p-6 hover:border-brand-light hover:bg-brand-50 transition cursor-pointer group">
+                    <h3
+                        class="font-bold text-lg text-gray-900 group-hover:text-brand flex justify-between items-center">
+                        Do you provide free installation?
+                        <i class="fas fa-plus text-sm text-gray-400 group-hover:text-brand"></i>
+                    </h3>
+                    <p class="text-gray-600 mt-2 text-sm">Yes, installation is included in our quoted price for most
+                        locations in Cochin and surrounding districts.</p>
+                </div>
+
+                <div
+                    class="border border-gray-200 rounded-2xl p-6 hover:border-brand-light hover:bg-brand-50 transition cursor-pointer group">
+                    <h3
+                        class="font-bold text-lg text-gray-900 group-hover:text-brand flex justify-between items-center">
+                        What is the warranty period?
+                        <i class="fas fa-plus text-sm text-gray-400 group-hover:text-brand"></i>
+                    </h3>
+                    <p class="text-gray-600 mt-2 text-sm">We provide a standard 5-year warranty on the mechanism of our
+                        pleated nets and a 2-year warranty on the mesh against manufacturing defects.</p>
+                </div>
+
+                <div
+                    class="border border-gray-200 rounded-2xl p-6 hover:border-brand-light hover:bg-brand-50 transition cursor-pointer group">
+                    <h3
+                        class="font-bold text-lg text-gray-900 group-hover:text-brand flex justify-between items-center">
+                        Can the nets be washed?
+                        <i class="fas fa-plus text-sm text-gray-400 group-hover:text-brand"></i>
+                    </h3>
+                    <p class="text-gray-600 mt-2 text-sm">Absolutely. Our fiberglass and polyester meshes are
+                        water-resistant and can be cleaned using a vacuum cleaner or a wet cloth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-20 pb-10 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="font-heading font-bold text-2xl text-white">
+                            AIR<span class="text-brand">WELL</span>
+                        </span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm">
+                        Protecting families in Kerala with premium quality mosquito nets.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-brand hover:text-white transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-brand hover:text-white transition"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-brand"></i>
+                            <span>123, Near Main Bridge,<br>Cochin, Kerala - 682001</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-brand"></i>
+                            <span>+91 790 701 3081</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="index.html" class="hover:text-brand transition">Home</a></li>
+                        <li><a href="products.html" class="hover:text-brand transition">Products</a></li>
+                        <li><a href="about.html" class="hover:text-brand transition">About Us</a></li>
+                        <li><a href="contact.html" class="text-brand">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-xs">
+                &copy; 2024 Airwell Mosquito Net Fittings.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const openBtn = document.getElementById('open-menu');
+        const closeBtn = document.getElementById('close-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        openBtn.addEventListener('click', () => mobileMenu.classList.remove('translate-x-full'));
+        closeBtn.addEventListener('click', () => mobileMenu.classList.add('translate-x-full'));
+        mobileLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('translate-x-full')));
+    </script>
+</body>
+
+</html>

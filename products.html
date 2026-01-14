@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Airwell Mosquito Net Fittings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#D90429',
+                            dark: '#8D0801',
+                            light: '#EF233C',
+                            50: '#FFF5F5',
+                        }
+                    },
+                    boxShadow: {
+                        'card': '0 10px 40px -10px rgba(0,0,0,0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .product-card:hover .card-img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-white z-50 transform translate-x-full transition-transform duration-300 flex flex-col justify-center items-center space-y-8 md:hidden">
+        <button id="close-menu" class="absolute top-6 right-6 text-3xl text-gray-800 focus:outline-none"><i
+                class="fas fa-times"></i></button>
+        <a href="index.html" class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">Home</a>
+        <a href="products.html" class="mobile-link text-2xl font-heading font-bold text-brand">Products</a>
+        <a href="about.html"
+            class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">About</a>
+        <a href="contact.html"
+            class="mobile-link text-2xl font-heading font-bold text-gray-800 hover:text-brand">Contact</a>
+    </div>
+
+    <nav class="fixed w-full z-40 top-0 glass-nav border-b border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center gap-2">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-brand to-brand-dark rounded-lg flex items-center justify-center text-white shadow-lg">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <span class="font-heading font-bold text-2xl tracking-tight text-gray-900">
+                        AIR<span class="text-brand">WELL</span>
+                    </span>
+                </a>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">HOME</a>
+                    <a href="products.html" class="text-sm font-bold text-brand transition">PRODUCTS</a>
+                    <a href="about.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">ABOUT</a>
+                    <a href="contact.html"
+                        class="text-sm font-semibold text-gray-600 hover:text-brand transition">CONTACT</a>
+                    <a href="contact.html"
+                        class="bg-brand hover:bg-brand-dark text-white px-6 py-2.5 rounded-full font-medium transition shadow-lg shadow-brand/20 transform hover:-translate-y-0.5">
+                        Get Quote
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="open-menu" class="text-gray-800 hover:text-brand focus:outline-none text-2xl">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-12 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-heading font-bold text-gray-900 mb-4">Our Complete <span
+                    class="text-brand">Catalog</span></h1>
+            <p class="text-gray-500 max-w-2xl mx-auto">Browse our wide range of premium mosquito protection solutions.
+                From sleek pleated systems to robust security doors.</p>
+        </div>
+    </header>
+
+    <div class="sticky top-20 z-30 bg-gray-50/95 backdrop-blur py-4 border-b border-gray-200 mb-10 shadow-sm">
+        <div class="container mx-auto px-4 overflow-x-auto">
+            <div class="flex space-x-2 md:justify-center min-w-max">
+                <button class="px-6 py-2 rounded-full bg-brand text-white font-semibold text-sm shadow-md">All
+                    Products</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand font-semibold text-sm transition">Pleated
+                    Systems</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand font-semibold text-sm transition">Doors
+                    & Grills</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand font-semibold text-sm transition">Velcro
+                    & Fixed</button>
+                <button
+                    class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand font-semibold text-sm transition">Blinds</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="pb-24">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <span
+                            class="absolute top-3 left-3 bg-yellow-400 text-yellow-900 text-xs font-bold px-2 py-1 rounded z-10">BEST
+                            SELLER</span>
+                        <img src="https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Windows</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Pleated Mosquito Net</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">The modern standard. Zig-zag mesh that folds
+                            away neatly when not in use. Space saving.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-arrows-alt-h"></i>
+                                Sliding</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-tint"></i> Washable</span>
+                        </div>
+                        <a href="single.html"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <span
+                            class="absolute top-3 left-3 bg-blue-100 text-blue-700 text-xs font-bold px-2 py-1 rounded z-10">BALCONY</span>
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Doors</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Magnetic Screen Door</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Split center opening with strong magnets.
+                            Auto-closes behind you. Perfect for high traffic.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-magnet"></i> Auto-Close</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-paw"></i> Pet Friendly</span>
+                        </div>
+                        <a href="single.html"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <span
+                            class="absolute top-3 left-3 bg-green-100 text-green-700 text-xs font-bold px-2 py-1 rounded z-10">ECONOMY</span>
+                        <img src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Windows</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Velcro / Sticker Net</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">The most affordable solution. Fiber mesh
+                            attached via industrial velcro tape to the window frame.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-hand-holding-usd"></i>
+                                Cheap</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-trash-alt"></i>
+                                Removable</span>
+                        </div>
+                        <a href="single.html"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1505409627996-7661074f4c22?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Heavy Duty</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Openable Frame Net</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Solid aluminum frame that opens like a
+                            regular window. Uses stainless steel mesh for security.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-shield-alt"></i> Strong</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-door-open"></i> Hinged</span>
+                        </div>
+                        <a href="single.html"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1534237710431-e2fc698436d5?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Premium</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Rolling / Shutter Net</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Vertical retractable mechanism. Pull down
+                            when needed, rolls up into a cassette when not.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-arrow-down"></i>
+                                Vertical</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-eye-slash"></i> Hidden</span>
+                        </div>
+                        <a href="single.html"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1585128719715-46776b56a0d1?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Small Windows</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Ventilator Mesh</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Fixed frame options for bathroom and kitchen
+                            ventilators. High airflow design.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-wind"></i> Airflow</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-th-large"></i> Custom
+                                Size</span>
+                        </div>
+                        <a href="single.html"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <span
+                            class="absolute top-3 left-3 bg-purple-100 text-purple-700 text-xs font-bold px-2 py-1 rounded z-10">DECOR</span>
+                        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Interior</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Honeycomb Blinds</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Stylish window blinds that offer thermal
+                            insulation and light control. Available in blackout.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-sun"></i> Insulation</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-palette"></i> Colors</span>
+                        </div>
+                        <a href="single.html"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+                <div
+                    class="product-card group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-card hover:shadow-2xl transition-all duration-300">
+                    <div class="relative h-60 overflow-hidden bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=600&auto=format&fit=crop&q=80"
+                            class="card-img w-full h-full object-cover transition duration-700">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-brand font-bold uppercase tracking-wider mb-1">Balcony</div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900 mb-2">Anti-Bird Netting</h3>
+                        <p class="text-sm text-gray-500 mb-4 line-clamp-2">Strong nylon netting to keep pigeons and
+                            birds out of balconies and duct areas.</p>
+                        <div class="flex items-center gap-2 mb-4 text-xs text-gray-500">
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-crow"></i> Bird Proof</span>
+                            <span class="bg-gray-100 px-2 py-1 rounded"><i class="fas fa-building"></i> High Rise</span>
+                        </div>
+                        <a href="#contact"
+                            class="block w-full text-center bg-brand-50 text-brand font-bold py-2 rounded-lg hover:bg-brand hover:text-white transition">Get
+                            Price</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-brand text-white py-16 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">Can't decide what you need?</h2>
+            <p class="text-brand-50 text-lg mb-8 max-w-2xl mx-auto">Our experts can visit your home for a free
+                inspection and measurement service.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact"
+                    class="bg-white text-brand font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition">Book
+                    Free Inspection</a>
+                <a href="tel:+917907013081"
+                    class="border-2 border-white text-white font-bold py-3 px-8 rounded-full hover:bg-white/10 transition">Call
+                    Support</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-white pt-20 pb-10 border-t border-gray-200">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="font-heading font-bold text-2xl text-gray-900">
+                            AIR<span class="text-brand">WELL</span>
+                        </span>
+                    </div>
+                    <p class="text-gray-500 mb-6">
+                        Protecting families in Kerala with premium quality mosquito nets and blinds.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-brand hover:text-white transition"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-brand hover:text-white transition"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-brand"></i>
+                            <span>123, Near Main Bridge,<br>Cochin, Kerala - 682001</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-brand"></i>
+                            <span>+91 790 701 3081</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-600">
+                        <li><a href="index.html" class="hover:text-brand transition">Home</a></li>
+                        <li><a href="products.html" class="text-brand">Products</a></li>
+                        <li><a href="about.html" class="hover:text-brand transition">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-brand transition">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-100 pt-8 text-center text-gray-400 text-sm">
+                &copy; 2024 Airwell Mosquito Net Fittings.
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917907013081" target="_blank"
+        class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition hover:-translate-y-1 animate-bounce">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const openBtn = document.getElementById('open-menu');
+        const closeBtn = document.getElementById('close-menu');
+        openBtn.addEventListener('click', () => mobileMenu.classList.remove('translate-x-full'));
+        closeBtn.addEventListener('click', () => mobileMenu.classList.add('translate-x-full'));
+    </script>
+</body>
+
+</html>
